@@ -1,0 +1,8 @@
+Video URL:
+https://hijack9111.github.io/player/?list=https://raw.githubusercontent.com/hijack9111/f8da1ae92dc8811f/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://hijack9111.github.io/player/?list=https://raw.githubusercontent.com/hijack9111/f8da1ae92dc8811f/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/MxTYXJ7W/Toonworld4all-Fairy-Tail-S04-E12-1080p-x265-10bit-BDRip-Hindi-Eng-Jap-ESub-thumbnail.jpg
